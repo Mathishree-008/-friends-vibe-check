@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b0d">
+  <meta name="description" content="Friends Vibe Check — a chaotic little universe made for besties.">
+  <title>Friends Vibe Check 💚</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="floaties" id="floaties" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <section class="welcome-screen" id="welcomeScreen" aria-label="Welcome">
+    <div class="welcome-orbit orbit-one"></div><div class="welcome-orbit orbit-two"></div>
+    <div class="welcome-spark spark-a">✦</div><div class="welcome-spark spark-b">✧</div>
+    <div class="welcome-card">
+      <div class="welcome-kicker">A LITTLE CHAOS, A LOT OF FRIENDSHIP</div>
+      <div class="mascot mascot-big" aria-label="A funny yellow cartoon buddy">
+        <div class="mascot-hair"></div><div class="goggles"><i></i><i></i></div>
+        <div class="mascot-mouth"><span></span></div>
+        <div class="mascot-body"><b></b><b></b></div>
+        <div class="mascot-arm arm-left"></div><div class="mascot-arm arm-right"></div>
+        <div class="mascot-leg leg-left"></div><div class="mascot-leg leg-right"></div>
+      </div>
+      <p class="hello-line">Hiiii besties! <span>😛</span></p>
+      <h1>Welcome to our<br><em>crazy universe!</em></h1>
+      <p class="welcome-copy">Where best friends become legends<br>and every day is a new level of trouble.</p>
+      <button class="enter-btn" id="enterBtn">LET'S ENTER <span>🚀</span></button>
+      <div class="tiny-note">WARNING: UNLIMITED TROUBLE AHEAD</div>
+    </div>
+    <button class="skip-welcome" id="skipWelcome">Skip intro ↗</button>
+  </section>
+
+  <main id="mainSite" class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Friends Vibe Check home"><span class="brand-mark">💚</span><span>friends<span class="brand-light">vibecheck</span></span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#games">Fun zone</a><a href="#memories">Memories</a><a href="#surprise">Surprise</a>
+      </nav>
+      <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound effects">🔔 <span>Sound</span></button>
+    </header>
+
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR FRIENDSHIP HQ IS OPEN</div>
+        <h2>Besties, chaos<br> & <span>good vibes.</span></h2>
+        <p>A tiny corner of the internet for big laughs, silly challenges and memories that deserve their own museum.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#games">Explore the fun <span>✦</span></a><a class="text-btn" href="#memories">Make a memory ↓</a></div>
+        <div class="hero-stats"><div><strong>∞</strong><small>inside jokes</small></div><div><strong>100%</strong><small>bestie energy</small></div><div><strong>0</strong><small>boring moments</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-ring ring-a"></div><div class="hero-ring ring-b"></div>
+        <div class="hero-bubble bubble-one">BESTIE<br>ALERT! 💚</div><div class="hero-bubble bubble-two">hehe 😜</div>
+        <div class="mascot mascot-hero"><div class="mascot-hair"></div><div class="goggles"><i></i><i></i></div><div class="mascot-mouth"><span></span></div><div class="mascot-body"><b></b><b></b></div><div class="mascot-arm arm-left"></div><div class="mascot-arm arm-right"></div><div class="mascot-leg leg-left"></div><div class="mascot-leg leg-right"></div></div>
+        <div class="hero-star star-one">✦</div><div class="hero-star star-two">✧</div><div class="hero-star star-three">✦</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Friendship announcements"><div class="ticker-track"><span>💚 BESTIE MODE: ON</span><span>😂 CHAOS LEVEL: MAX</span><span>✨ GOOD VIBES ONLY</span><span>🍌 BANANA BRAIN MOMENTS</span><span>💚 BESTIE MODE: ON</span><span>😂 CHAOS LEVEL: MAX</span><span>✨ GOOD VIBES ONLY</span></div></section>
+
+    <section class="section-wrap games-section" id="games">
+      <div class="section-heading"><div><div class="eyebrow">PICK YOUR PLAYGROUND</div><h2>The <span>fun zone</span></h2></div><p>Serious people not allowed.<br>Only premium-level silliness.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card vibe-card"><div class="card-icon">💚</div><div class="card-tag">01 / THE TEST</div><h3>Vibe Checker</h3><p>Find out your friendship vibe. Scientific? Absolutely not. Accurate? In your heart.</p><button class="card-btn" data-open="vibePanel">Check our vibe <span>↗</span></button><div class="card-deco">♡</div></article>
+        <article class="feature-card quiz-card"><div class="card-icon">🧠</div><div class="card-tag">02 / THE BRAIN CELL</div><h3>Bestie Quiz</h3><p>How well do you know each other? Time to expose those fake bestie skills.</p><button class="card-btn" data-open="quizPanel">Take the quiz <span>↗</span></button><div class="card-deco">?</div></article>
+        <article class="feature-card roast-card"><div class="card-icon">🔥</div><div class="card-tag">03 / FRIENDLY FIRE</div><h3>Roast Machine</h3><p>One click. One roast. Friendship survives... probably. Keep it playful!</p><button class="card-btn" data-open="roastPanel">Roast me <span>↗</span></button><div class="card-deco">!</div></article>
+      </div>
+    </section>
+
+    <section class="interactive-zone section-wrap" id="playground">
+      <div class="section-heading compact"><div><div class="eyebrow">LET THE NONSENSE BEGIN</div><h2>Choose your <span>chaos</span></h2></div></div>
+      <div class="tool-panel" id="vibePanel">
+        <div class="panel-emoji">💚</div><div class="panel-content"><div class="card-tag">FRIENDSHIP LAB</div><h3>Friendship Vibe Checker</h3><p>Enter two names and let the totally-unofficial friendship machine decide.</p><div class="input-row"><input id="nameOne" maxlength="22" placeholder="Your name" aria-label="Your name"><span>+</span><input id="nameTwo" maxlength="22" placeholder="Bestie's name" aria-label="Bestie's name"><button class="action-btn" id="checkVibe">Check!</button></div><div class="result" id="vibeResult" aria-live="polite">Your result will appear here ✨</div></div>
+      </div>
+      <div class="tool-panel" id="quizPanel">
+        <div class="panel-emoji">🧠</div><div class="panel-content"><div class="card-tag">BESTIE BRAIN TEST</div><h3>Who is the bigger troublemaker?</h3><p>Pick your answer. No arguing with the quiz master.</p><div class="quiz-options" id="quizOptions"><button data-answer="me">Obviously me 😇</button><button data-answer="friend">My bestie 😈</button><button data-answer="both">We are a disaster duo 😂</button></div><div class="result" id="quizResult" aria-live="polite">Choose wisely, bestie.</div></div>
+      </div>
+      <div class="tool-panel" id="roastPanel">
+        <div class="panel-emoji">🔥</div><div class="panel-content"><div class="card-tag">100% FRIENDLY FIRE</div><h3>Roast Machine</h3><p>Press the button for a certified silly roast.</p><button class="action-btn" id="roastBtn">Generate a roast 😂</button><div class="result roast-result" id="roastResult" aria-live="polite">Your roast is loading... just kidding 😜</div></div>
+      </div>
+    </section>
+
+    <section class="memory-section section-wrap" id="memories">
+      <div class="section-heading"><div><div class="eyebrow">THE HALL OF LEGENDS</div><h2>Our <span>memory wall</span></h2></div><p>Save the tiny moments<br>that become big stories.</p></div>
+      <div class="memory-layout"><div class="memory-form"><div class="memory-sticker">📸</div><h3>Add a memory</h3><p>That one funny moment you never stop talking about.</p><input id="memoryTitle" maxlength="50" placeholder="Memory title..."><textarea id="memoryText" maxlength="180" placeholder="What happened? Tell the story..."></textarea><button class="action-btn" id="addMemory">Pin this memory ✦</button><small>Memories stay saved in this browser.</small></div><div class="memory-list" id="memoryList"><div class="empty-memory"><span>🫧</span><h3>Your memory wall is waiting!</h3><p>Add your first legendary moment.</p></div></div></div>
+    </section>
+
+    <section class="surprise-section section-wrap" id="surprise">
+      <div class="surprise-card"><div class="surprise-spark">✦ ✧ ✦</div><div class="surprise-gift">🎁</div><div class="eyebrow">A LITTLE SOMETHING FOR YOUR PEOPLE</div><h2>Need a reminder<br>that you're <span>iconic?</span></h2><p>Open a random bestie message. Warning: may cause uncontrollable smiling.</p><button class="primary-btn" id="surpriseBtn">Open my surprise <span>💌</span></button><div class="surprise-message" id="surpriseMessage" aria-live="polite"></div></div>
+    </section>
+
+    <footer class="footer"><div class="footer-brand">💚 friendsvibecheck</div><p>Made of giggles, memories & a little bit of chaos.</p><span>STAY WEIRD. STAY BESTIES. ✦</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
